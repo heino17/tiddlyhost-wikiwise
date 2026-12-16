@@ -9,7 +9,7 @@
 /* 2. Japanisch – Hina Mincho */
 @font-face {
   font-family: 'Hina Mincho';
-  src: url('/assets/SourceHanSerifJP-VF.otf.woff2') format('woff2');
+  src: font-url('SourceHanSerifJP-VF.otf.woff2') format('woff2');
   font-weight: 500;
   font-style: normal;
   font-display: swap;
@@ -18,7 +18,7 @@
 /* 3. Koreanisch – Song Myung */
 @font-face {
   font-family: 'Song Myung';
-  src: url('/assets/SourceHanSerifKR-VF.otf.woff2') format('woff2');
+  src: font-url('SourceHanSerifKR-VF.otf.woff2') format('woff2');
   font-weight: 500;
   font-style: normal;
   font-display: swap;
@@ -27,7 +27,7 @@
 /* 4. Chinesisch – Ma Shan Zheng woff2, truetype, opentype*/
 @font-face {
   font-family: 'Ma Shan Zheng';
-  src: url('/assets/SourceHanSerifCN-VF.otf.woff2') format('woff2');
+  src: font-url('SourceHanSerifCN-VF.otf.woff2') format('woff2');
   font-weight: 500;
   font-style: normal;
   font-display: swap;
