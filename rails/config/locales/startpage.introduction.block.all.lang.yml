@@ -5,9 +5,9 @@
 # en, de, ru, es, fr, ja, ko, zh_CN
 ---
 en:
-  startpage_introduction_block_title: "Wikiwise"
+  startpage_introduction_block_title: "THE WikiHost"
   startpage_introduction_block: |
-    is a test and development installation of the fork <strong>THE WikiHost</strong>,
+    THE WikiHost is a test and development installation of the fork <strong>Tiddlyhost-wikiwise</strong>,
     based on <a href="https://tiddlyhost.com" target="_blank">Tiddlyhost</a>,
     a Rails application developed by Simon Baird for creating and hosting TiddlyWiki sites.
 
@@ -39,9 +39,9 @@ en:
     <u><b>Creating an account is not possible on this test installation!</b></u>
 
 de:
-  startpage_introduction_block_title: "Wikiwise"
+  startpage_introduction_block_title: "THE WikiHost"
   startpage_introduction_block: |
-    ist eine Test- und Entwicklungs-Installation des Forks <strong>THE WikiHost</strong> 
+    ist eine Test- und Entwicklungs-Installation des Forks <strong>Tiddlyhost-wikiwise</strong>
     basierend auf <a href="https://tiddlyhost.com" target="_blank">Tiddlyhost</a>, 
     einer von Simon Baird entwickelten Rails-Anwendung zum Erstellen und Hosten von TiddlyWiki-Seiten.
     
@@ -72,9 +72,9 @@ de:
     <u><b>Das Erstellen eines Kontos ist auf dieser Testinstallation nicht möglich!</b></u>
 
 ru:
-  startpage_introduction_block_title: "Wikiwise"
+  startpage_introduction_block_title: "THE WikiHost"
   startpage_introduction_block: |
-    является тестовой и разработческой установкой форка <strong>THE WikiHost</strong>,
+    THE WikiHost — тестовая и разработческая установка форка <strong>Tiddlyhost-wikiwise</strong>,
     основанного на <a href="https://tiddlyhost.com" target="_blank">Tiddlyhost</a>,
     Rails‑приложении, созданном Саймоном Бэрдом для создания и размещения TiddlyWiki‑страниц.
 
@@ -106,9 +106,9 @@ ru:
     <u><b>Создание учётной записи на этой тестовой установке невозможно!</b></u>
 
 es:
-  startpage_introduction_block_title: "Wikiwise"
+  startpage_introduction_block_title: "THE WikiHost"
   startpage_introduction_block: |
-    es una instalación de prueba y desarrollo del fork <strong>THE WikiHost</strong>,
+    THE WikiHost es una instalación de prueba y desarrollo del fork <strong>Tiddlyhost-wikiwise</strong>,
     basada en <a href="https://tiddlyhost.com" target="_blank">Tiddlyhost</a>,
     una aplicación Rails desarrollada por Simon Baird para crear y alojar sitios TiddlyWiki.
 
@@ -140,9 +140,9 @@ es:
     <u><b>¡No es posible crear una cuenta en esta instalación de prueba!</b></u>
 
 fr:
-  startpage_introduction_block_title: "Wikiwise"
+  startpage_introduction_block_title: "THE WikiHost"
   startpage_introduction_block: |
-    est une installation de test et de développement du fork <strong>THE WikiHost</strong>,
+    THE WikiHost est une installation de test et de développement du fork <strong>Tiddlyhost-wikiwise</strong>,
     basée sur <a href="https://tiddlyhost.com" target="_blank">Tiddlyhost</a>,
     une application Rails développée par Simon Baird pour créer et héberger des sites TiddlyWiki.
 
@@ -174,9 +174,9 @@ fr:
     <u><b>La création d’un compte n’est pas possible sur cette installation de test !</b></u>
 
 ja:
-  startpage_introduction_block_title: "Wikiwise"
+  startpage_introduction_block_title: "THE WikiHost"
   startpage_introduction_block: |
-    は、フォーク版 <strong>THE WikiHost</strong> のテストおよび開発用インストールです。
+    THE WikiHost は、フォーク版 <strong>Tiddlyhost-wikiwise</strong> のテストおよび開発用インストールです。
     これは <a href="https://tiddlyhost.com" target="_blank">Tiddlyhost</a> を基にしており、
     Simon Baird によって開発された、TiddlyWiki サイトを作成・ホストするための Rails アプリケーションです。
 
@@ -208,9 +208,9 @@ ja:
     <u><b>このテストインストールではアカウントを作成できません！</b></u>
 
 ko:
-  startpage_introduction_block_title: "Wikiwise"
+  startpage_introduction_block_title: "THE WikiHost"
   startpage_introduction_block: |
-    는 포크 버전 <strong>THE WikiHost</strong> 의 테스트 및 개발용 설치입니다.
+    THE WikiHost는 포크 버전 <strong>Tiddlyhost-wikiwise</strong> 의 테스트 및 개발용 설치입니다.
     이는 <a href="https://tiddlyhost.com" target="_blank">Tiddlyhost</a> 를 기반으로 하며,
     Simon Baird 가 개발한 TiddlyWiki 사이트 생성 및 호스팅용 Rails 애플리케이션입니다.
 
@@ -242,9 +242,9 @@ ko:
     <u><b>이 테스트 설치에서는 계정을 생성할 수 없습니다!</b></u>
 
 zh_CN:
-  startpage_introduction_block_title: "Wikiwise"
+  startpage_introduction_block_title: "THE WikiHost"
   startpage_introduction_block: |
-    THE WikiHost 是分支 <strong>Tiddlyhost-Wikiwise</strong> 的测试与开发安装，
+    THE WikiHost 是分支 <strong>Tiddlyhost-wikiwise</strong> 的测试与开发安装，
     基于 <a href="https://tiddlyhost.com" target="_blank">Tiddlyhost</a>，
     这是由 Simon Baird 开发的用于创建和托管 TiddlyWiki 网站的 Rails 应用。
 

@@ -5,21 +5,21 @@
 de:
   # explore-site
   site_explore_title: "Schaufenster"
-  site_explore_explanation_text: "Entdecke die Inhalte, die von Tiddlyhost-Nutzern erstellt und geteilt wurden."
+  site_explore_explanation_text: "Entdecke die Inhalte, die von THE WikiHost -Nutzern erstellt und geteilt wurden."
   # templates only switch
   explore_view_templates_only: "nur Vorlagen"
-  explore_view_templates_only_tooltip: "Vorlagen sind von Tiddlyhost-Benutzern erstellte 
+  explore_view_templates_only_tooltip: "Vorlagen sind von THE WikiHost -Benutzern erstellte
   und für andere freigegebene „leere“ Vorlagen. Du kannst allgemeine Verbesserungen und Anpassungen enthalten 
   oder für einen bestimmten speziellen Zweck entwickelt worden sein."
   # templates-site
   site_templates_title: "Vorlagen"
   site_templates_explanation_text: "Vorlagen sind nützliche oder interessante angepasste Versionen von TiddlyWiki, 
-  die von Tiddlyhost-Benutzern erstellt wurden, die Du kopieren und für Dich selbst verwenden kannst. 
-  Klicke auf \"Klonen\", um eine Website auf Tiddlyhost unter Verwendung einer Vorlage zu erstellen, 
+  Feather Wiki, Siteleteer oder SimpleWiki, die von THE WikiHost -Benutzern erstellt wurden, die Du kopieren und für Dich selbst verwenden kannst.
+  Klicke auf \"Klonen\", um eine Website auf THE WikiHost unter Verwendung einer Vorlage zu erstellen,
   oder klicke auf \"Herunterladen\", um eine Kopie herunterzuladen und lokal zu verwenden."  
   # hub view - may be not good choosen
   hub_view_all_sites: "Alle Seiten"
-  hub_view_created_by_user: "Seiten erstellt von Tiddlyhost-Anwender"
+  hub_view_created_by_user: "Seiten erstellt von THE WikiHost -Anwender"
   hub_view_list_kind: "Art"
   hub_view_list_show_all: "Zeige alle"
   hub_view_list_sort_by: "Sortiere nach"
@@ -113,8 +113,8 @@ de:
       site: { one: "Seite getagged mit", other: "Seiten getagged mit" }
       template: { one: "Vorlage getagged mit", other: "Vorlagen getagged mit" }
     created_by:
-      site: "Seiten erstellt von Tiddlyhost user"
-      template: "Vorlagen erstellt von Tiddlyhost user"
+      site: "Seiten erstellt von THE WikiHost user"
+      template: "Vorlagen erstellt von THE WikiHost user"
     suffix:
       tagged_with: "mit dem Tag"
       matching: "mit Suchbegriff"

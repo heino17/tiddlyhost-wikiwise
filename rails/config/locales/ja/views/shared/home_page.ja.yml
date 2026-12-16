@@ -9,12 +9,10 @@ ja:
   signed_out_col1_heading: "数秒であなただけの wiki"  
   signed_out_col1_text: "インストール不要で、数秒で強力かつ拡張可能な個人用 wiki を無料で手に入れられます。  
   プライベート・公開・または以下で紹介することも可能です："  
-  signed_out_col2_heading: "TiddlyWiki によって駆動"  
-  signed_out_col2_text: "Tiddlyhost は <a href=\"https://tiddlywiki.com/\" target=_blank>TiddlyWiki</a> を基盤としています。  
-  これは革新的なオープンソース JavaScript wiki です。また、新しい超軽量 <a href=\"https://feather.wiki/\" target=_blank>Feather Wiki</a> や  
-  クラシックなオリジナル <a href=\"https://classic.tiddlywiki.com/\" target=_blank>TiddlyWiki Classic</a> にも対応しています。"  
+  signed_out_col2_heading: ""
+  signed_out_col2_text: ""
   signed_out_col3_heading: "このインストールについて"  
-  signed_out_col3_text: "THE WikiHost<br>は、Simon Baird による TiddlyWiki サイトの作成・ホスティング用 Rails アプリケーション Tiddlyhost をベースにした、<a href=\"https://github.com/heino17/tiddlyhost-wikiwise\" target=_blank>Tiddlyhost-Wikiwise</a> フォークのテストおよび開発用インストールです。"
+  signed_out_col3_text: "THE WikiHost<br>は、Simon Baird による TiddlyWiki サイトの作成・ホスティング用 Rails アプリケーション Tiddlyhost をベースにした、<a href=\"https://github.com/heino17/tiddlyhost-wikiwise\" target=_blank>Tiddlyhost-wikiwise</a> フォークのテストおよび開発用インストールです。"
   signed_out_linkto_explore: "探索ページ"
   # Startpage Get started now - box
   get_started_heading: "今すぐ始める"

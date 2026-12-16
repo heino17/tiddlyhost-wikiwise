@@ -5,16 +5,16 @@
 es:
   # explore-site
   site_explore_title: "Explorar"
-  site_explore_explanation_text: "Descubre contenido creado y compartido por usuarios de Tiddlyhost."
+  site_explore_explanation_text: "Descubre contenido creado y compartido por usuarios de THE WikiHost."
   # templates only switch
   explore_view_templates_only: "Solo plantillas"
-  explore_view_templates_only_tooltip: "Las plantillas son \"vacíos\" personalizados creados por usuarios de Tiddlyhost y compartidos para que otros los usen. Pueden contener mejoras y personalizaciones de propósito general o estar diseñadas para un propósito especializado en particular."
+  explore_view_templates_only_tooltip: "Las plantillas son \"vacíos\" personalizados creados por usuarios de THE WikiHost y compartidos para que otros los usen. Pueden contener mejoras y personalizaciones de propósito general o estar diseñadas para un propósito especializado en particular."
   # templates-site
   site_templates_title: "Plantillas"
-  site_templates_explanation_text: "Las plantillas son ediciones personalizadas útiles o interesantes de TiddlyWiki, creadas por usuarios de Tiddlyhost, que puedes copiar y usar tú mismo. Haz clic en \"Clonar\" para crear un sitio en Tiddlyhost usando una plantilla, o en \"Descargar\" para descargar una copia para usar localmente."
+  site_templates_explanation_text: "Las plantillas son ediciones personalizadas útiles o interesantes de TiddlyWiki, Feather Wiki, Siteleteer o SimpleWiki, creadas por usuarios de THE WikiHost, que puedes copiar y usar tú mismo. Haz clic en \"Clonar\" para crear un sitio en THE WikiHost usando una plantilla, o en \"Descargar\" para descargar una copia para usar localmente."
   # hub view
   hub_view_all_sites: "Todos los sitios"
-  hub_view_created_by_user: "Sitios creados por usuario de Tiddlyhost"
+  hub_view_created_by_user: "Sitios creados por usuario de THE WikiHost"
   hub_view_list_kind: "Tipo"
   hub_view_list_show_all: "mostrar todos"
   hub_view_list_sort_by: "ordenar por"
@@ -107,8 +107,8 @@ es:
       site: { one: "Sitio etiquetado con", other: "Sitios etiquetados con" }
       template: { one: "Plantilla etiquetada con", other: "Plantillas etiquetadas con" }
     created_by:
-      site: "Sitios creados por usuario de Tiddlyhost"
-      template: "Plantillas creadas por usuario de Tiddlyhost"
+      site: "Sitios creados por usuario de THE WikiHost"
+      template: "Plantillas creadas por usuario de THE WikiHost"
     suffix:
       tagged_with: "etiquetado con"
       matching: "que coinciden"

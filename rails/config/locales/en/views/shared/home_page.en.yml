@@ -8,10 +8,10 @@ en:
   # Start Page Texts
   signed_out_col1_heading: "Your own wiki in seconds"  
   signed_out_col1_text: "Get your own powerful, extensible, personal wiki for free in seconds with no installation required. Make it private, public, or show it off on the"  
-  signed_out_col2_heading: "Powered by TiddlyWiki"  
-  signed_out_col2_text: "Tiddlyhost is powered by <a href=\"https://tiddlywiki.com/\" target=_blank>TiddlyWiki</a> the revolutionary open source JavaScript wiki. It also supports the new superlight <a href=\"https://feather.wiki/\" target=_blank>Feather Wiki</a> and the old-school original <a href=\"https://classic.tiddlywiki.com/\" target=_blank>TiddlyWiki Classic</a>."  
+  signed_out_col2_heading: ""
+  signed_out_col2_text: ""
   signed_out_col3_heading: "About this installation"  
-  signed_out_col3_text: "THE WikiHost<br>is a test and development installation of the <a href=\"https://github.com/heino17/tiddlyhost-wikiwise\" target=_blank>Tiddlyhost-Wikiwise</a> fork, based on Tiddlyhost, a Rails application by Simon Baird for creating and hosting TiddlyWiki sites."
+  signed_out_col3_text: "THE WikiHost<br>is a test and development installation of the <a href=\"https://github.com/heino17/tiddlyhost-wikiwise\" target=_blank>Tiddlyhost-wikiwise</a> fork, based on Tiddlyhost, a Rails application by Simon Baird for creating and hosting TiddlyWiki sites."
   signed_out_linkto_explore: "Explore page"
   # Startpage Get started now - box
   get_started_heading: "Get started now"

@@ -4,18 +4,18 @@
 ko:
   # explore-site
   site_explore_title: "탐색"
-  site_explore_explanation_text: "Tiddlyhost 사용자가 만들고 공유한 콘텐츠를 발견해보세요."
+  site_explore_explanation_text: "THE WikiHost 사용자가 만들고 공유한 콘텐츠를 발견해보세요."
   # templates only switch
   explore_view_templates_only: "템플릿만"
-  explore_view_templates_only_tooltip: "템플릿은 Tiddlyhost 사용자가 만든 커스텀 '빈 파일'로, 다른 사람이 사용할 수 있도록 공유됩니다.  
+  explore_view_templates_only_tooltip: "템플릿은 THE WikiHost 사용자가 만든 커스텀 '빈 파일'로, 다른 사람이 사용할 수 있도록 공유됩니다.  
   범용적인 기능 강화나 커스터마이징이 포함되어 있거나, 특정 전문 용도에 맞춰 설계된 경우가 많습니다."
   # templates-site
   site_templates_title: "템플릿"
-  site_templates_explanation_text: "템플릿은 Tiddlyhost 사용자가 만든 유용하거나 흥미로운 TiddlyWiki 커스텀 버전입니다.  
-  복사해서 직접 사용할 수 있어요. '복제'를 클릭하면 Tiddlyhost에서 템플릿 기반 사이트를 만들고, '다운로드'를 클릭하면 로컬에서 사용할 사본을 받을 수 있습니다."
+  site_templates_explanation_text: "템플릿은 THE WikiHost 사용자가 만든 유용하거나 흥미로운 TiddlyWiki, Feather Wiki, Siteleteer, SimpleWiki 커스텀 버전입니다.  
+  복사해서 직접 사용할 수 있어요. '복제'를 클릭하면 THE WikiHost에서 템플릿 기반 사이트를 만들고, '다운로드'를 클릭하면 로컬에서 사용할 사본을 받을 수 있습니다."
   # hub view
   hub_view_all_sites: "전체 사이트"
-  hub_view_created_by_user: "Tiddlyhost 사용자가 만든 사이트"
+  hub_view_created_by_user: "THE WikiHost 사용자가 만든 사이트"
   hub_view_list_kind: "종류"
   hub_view_list_show_all: "전체 보기"
   hub_view_list_sort_by: "정렬 기준"
@@ -107,8 +107,8 @@ ko:
       site: { one: "태그된 사이트", other: "태그된 사이트" }
       template: { one: "태그된 템플릿", other: "태그된 템플릿" }
     created_by:
-      site: "Tiddlyhost 사용자가 만든 사이트"
-      template: "Tiddlyhost 사용자가 만든 템플릿"
+      site: "THE WikiHost 사용자가 만든 사이트"
+      template: "THE WikiHost 사용자가 만든 템플릿"
     suffix:
       tagged_with: "태그:"
       matching: "일치"

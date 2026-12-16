@@ -5,16 +5,16 @@
 fr:
   # explore-site
   site_explore_title: "Explorer"
-  site_explore_explanation_text: "Découvrez le contenu créé et partagé par les utilisateurs de Tiddlyhost."
+  site_explore_explanation_text: "Découvrez le contenu créé et partagé par les utilisateurs de THE WikiHost."
   # templates only switch
   explore_view_templates_only: "Modèles uniquement"
-  explore_view_templates_only_tooltip: "Les modèles sont des \"vides\" personnalisés créés par les utilisateurs de Tiddlyhost et partagés pour être utilisés par d'autres. Ils peuvent contenir des améliorations et personnalisations à usage général ou être conçus pour un objectif spécialisé particulier."
+  explore_view_templates_only_tooltip: "Les modèles sont des \"vides\" personnalisés créés par les utilisateurs de THE WikiHost et partagés pour être utilisés par d'autres. Ils peuvent contenir des améliorations et personnalisations à usage général ou être conçus pour un objectif spécialisé particulier."
   # templates-site
   site_templates_title: "Modèles"
-  site_templates_explanation_text: "Les modèles sont des éditions personnalisées utiles ou intéressantes de TiddlyWiki, créées par les utilisateurs de Tiddlyhost, que vous pouvez copier et utiliser vous-même. Cliquez sur \"Cloner\" pour créer un site sur Tiddlyhost en utilisant un modèle, ou sur \"Télécharger\" pour télécharger une copie à utiliser localement."
+  site_templates_explanation_text: "Les modèles sont des éditions personnalisées utiles ou intéressantes de TiddlyWiki, Feather Wiki, Siteleteer ou SimpleWiki, créées par les utilisateurs de THE WikiHost, que vous pouvez copier et utiliser vous-même. Cliquez sur \"Cloner\" pour créer un site sur THE WikiHost en utilisant un modèle, ou sur \"Télécharger\" pour télécharger une copie à utiliser localement."
   # hub view
   hub_view_all_sites: "Tous les sites"
-  hub_view_created_by_user: "Sites créés par un utilisateur de Tiddlyhost"
+  hub_view_created_by_user: "Sites créés par un utilisateur de THE WikiHost"
   hub_view_list_kind: "Type"
   hub_view_list_show_all: "tout afficher"
   hub_view_list_sort_by: "Trier par"
@@ -107,8 +107,8 @@ fr:
       site: { one: "Site étiqueté avec", other: "Sites étiquetés avec" }
       template: { one: "Modèle étiqueté avec", other: "Modèles étiquetés avec" }
     created_by:
-      site: "Sites créés par un utilisateur de Tiddlyhost"
-      template: "Modèles créés par un utilisateur de Tiddlyhost"
+      site: "Sites créés par un utilisateur de THE WikiHost"
+      template: "Modèles créés par un utilisateur de THE WikiHost"
     suffix:
       tagged_with: "étiqueté avec"
       matching: "correspondants"

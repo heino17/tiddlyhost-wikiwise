@@ -5,18 +5,18 @@
 ja:
   # explore-site
   site_explore_title: "探索"
-  site_explore_explanation_text: "Tiddlyhost ユーザーが作成・共有したコンテンツを発見しましょう。"
+  site_explore_explanation_text: "THE WikiHost ユーザーが作成・共有したコンテンツを発見しましょう。"
   # templates only switch
   explore_view_templates_only: "テンプレートのみ"
-  explore_view_templates_only_tooltip: "テンプレートは Tiddlyhost ユーザーが作成したカスタマイズ済みの「空の」ファイルで、他の人が利用できるように共有されています。  
+  explore_view_templates_only_tooltip: "テンプレートは THE WikiHost ユーザーが作成したカスタマイズ済みの「空の」ファイルで、他の人が利用できるように共有されています。  
   汎用的な機能強化やカスタマイズが含まれている場合もあれば、特定の専門用途向けに設計されている場合もあります。"
   # templates-site
   site_templates_title: "テンプレート"
-  site_templates_explanation_text: "テンプレートは Tiddlyhost ユーザーが作成した、便利または興味深いカスタマイズ版の TiddlyWiki です。  
-  コピーして自分で利用できます。「クローン」をクリックすると Tiddlyhost 上にテンプレートを使ったサイトを作成でき、「ダウンロード」をクリックするとローカルで使うコピーを取得できます。"
+  site_templates_explanation_text: "テンプレートは THE WikiHost ユーザーが作成した、便利または興味深いカスタマイズ版の TiddlyWiki、Feather Wiki、Siteleteer、SimpleWiki です。  
+  コピーして自分で利用できます。「クローン」をクリックすると THE WikiHost 上にテンプレートを使ったサイトを作成でき、「ダウンロード」をクリックするとローカルで使うコピーを取得できます。"
   # hub view
   hub_view_all_sites: "すべてのサイト"
-  hub_view_created_by_user: "Tiddlyhost ユーザーによる作成サイト"
+  hub_view_created_by_user: "THE WikiHost ユーザーによる作成サイト"
   hub_view_list_kind: "種類"
   hub_view_list_show_all: "すべて表示"
   hub_view_list_sort_by: "並べ替え"
@@ -108,8 +108,8 @@ ja:
       site: { one: "タグ付きサイト", other: "タグ付きサイト" }
       template: { one: "タグ付きテンプレート", other: "タグ付きテンプレート" }
     created_by:
-      site: "Tiddlyhost ユーザーによる作成サイト"
-      template: "Tiddlyhost ユーザーによる作成テンプレート"
+      site: "THE WikiHost ユーザーによる作成サイト"
+      template: "THE WikiHost ユーザーによる作成テンプレート"
     suffix:
       tagged_with: "タグ："
       matching: "一致"

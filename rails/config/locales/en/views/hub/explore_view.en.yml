@@ -5,20 +5,20 @@
 en:
   # explore-site
   site_explore_title: "Explore"
-  site_explore_explanation_text: "Discover content created and shared by Tiddlyhost users."
+  site_explore_explanation_text: "Discover content created and shared by THE WikiHost users."
   # templates only switch
   explore_view_templates_only: "Templates only"
-  explore_view_templates_only_tooltip: "Templates are customized \"empties\" created by Tiddlyhost users 
+  explore_view_templates_only_tooltip: "Templates are customized \"empties\" created by THE WikiHost users 
   and shared for use by others. They may contain general purpose enhancements and customizations
   or they may be designed for a particular specialized purpose."
   # templates-site
   site_templates_title: "Templates"
   site_templates_explanation_text: "Templates are useful or interesting customized editions of TiddlyWiki, 
-  created by Tiddlyhost users, that you can copy and use for yourself. 
-  Click \"Clone\" to create a site on Tiddlyhost using a template, or click \"Download\" to download a copy to use locally."  
+  Feather Wiki, Siteleteer, or SimpleWiki, created by THE WikiHost users, that you can copy and use for yourself. 
+  Click \"Clone\" to create a site on THE WikiHost using a template, or click \"Download\" to download a copy to use locally."  
   # hub view - may be not good choosen
   hub_view_all_sites: "All sites"
-  hub_view_created_by_user: "Sites created by Tiddlyhost user"
+  hub_view_created_by_user: "Sites created by THE WikiHost user"
   hub_view_list_kind: "Kind"
   hub_view_list_show_all: "show all"
   hub_view_list_sort_by: "sort by"
@@ -113,8 +113,8 @@ en:
       site: { one: "Site tagged with", other: "Sites tagged with" }
       template: { one: "Template tagged with", other: "Templates tagged with" }
     created_by:
-      site: "Sites created by Tiddlyhost user"
-      template: "Templates created by Tiddlyhost user"
+      site: "Sites created by THE WikiHost user"
+      template: "Templates created by THE WikiHost user"
     suffix:
       tagged_with: "tagged with"
       matching: "matching"

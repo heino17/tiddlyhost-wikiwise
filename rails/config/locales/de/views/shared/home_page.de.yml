@@ -9,13 +9,10 @@ de:
   signed_out_col1_heading: "Dein eigenes Wiki in Sekunden!"
   signed_out_col1_text: "Erstelle in wenigen Sekunden kostenlos Dein eigenes leistungsstarkes, erweiterbares, persönliches Wiki,
   ohne dass eine Installation erforderlich ist. Mach es privat, öffentlich oder zeige es auf der"
-  signed_out_col2_heading: "Unterstützt von TiddlyWiki"
-  signed_out_col2_text: "Tiddlyhost wird unterstützt von 
-  <a href=\"https://tiddlywiki.com/\" target=_blank>Tiddlywiki</a>, dem revolutionären Open-Source-JavaScript-Wiki. 
-  Es unterstützt auch das neue superleichte <a href=\"https://feather.wiki/\" target=_blank>Feather Wiki</a> und das alte Original 
-  <a href=\"https://classic.tiddlywiki.com/\" target=_blank>TiddlyWiki Classic</a>."
+  signed_out_col2_heading: ""
+  signed_out_col2_text: ""
   signed_out_col3_heading: "Über diese Installation"
-  signed_out_col3_text: "THE WikiHost<br>ist eine Test- und Entwicklungs-Installation des Forks <a href=\"https://github.com/heino17/tiddlyhost-wikiwise\" target=_blank>Tiddlyhost-Wikiwise</a> basierend auf Tiddlyhost, einer von Simon Baird entwickelten Rails-Anwendung zum Erstellen und Hosten von TiddlyWiki-Seiten."
+  signed_out_col3_text: "THE WikiHost<br>ist eine Test- und Entwicklungs-Installation des Forks <a href=\"https://github.com/heino17/tiddlyhost-wikiwise\" target=_blank>Tiddlyhost-wikiwise</a> basierend auf Tiddlyhost, einer von Simon Baird entwickelten Rails-Anwendung zum Erstellen und Hosten von TiddlyWiki-Seiten."
   signed_out_linkto_explore: "Schaufenster-Seite"
   # Startseite Login Box
   get_started_heading: "Jetzt loslegen"

@@ -5,18 +5,18 @@
 ru:
   # explore-site
   site_explore_title: "Исследование"
-  site_explore_explanation_text: "Откройте для себя контент, созданный и поделённый пользователями Tiddlyhost."
+  site_explore_explanation_text: "Откройте для себя контент, созданный и опубликованный пользователями THE WikiHost."
   # templates only switch
   explore_view_templates_only: "Только шаблоны"
-  explore_view_templates_only_tooltip: "Шаблоны — это кастомизированные 'пустышки', созданные пользователями Tiddlyhost и поделённые для использования другими.  
+  explore_view_templates_only_tooltip: "Шаблоны — это кастомизированные 'пустышки', созданные пользователями THE WikiHost и опубликованные для использования другими.  
   Они могут содержать общие улучшения и кастомизации или быть предназначены для конкретной специализированной цели."
   # templates-site
   site_templates_title: "Шаблоны"
-  site_templates_explanation_text: "Шаблоны — это полезные или интересные кастомизированные версии TiddlyWiki, созданные пользователями Tiddlyhost, которые вы можете скопировать и использовать сами.  
-  Нажмите 'Клон', чтобы создать сайт на Tiddlyhost с использованием шаблона, или 'Скачать', чтобы скачать копию для локального использования."
+  site_templates_explanation_text: "Шаблоны — это полезные или интересные кастомизированные версии TiddlyWiki, Feather Wiki, Siteleteer или SimpleWiki, созданные пользователями THE WikiHost, которые вы можете скопировать и использовать сами.  
+  Нажмите 'Клон', чтобы создать сайт на THE WikiHost с использованием шаблона, или 'Скачать', чтобы скачать копию для локального использования."
   # hub view
   hub_view_all_sites: "Все сайты"
-  hub_view_created_by_user: "Сайты, созданные пользователем Tiddlyhost"
+  hub_view_created_by_user: "Сайты, созданные пользователем THE WikiHost"
   hub_view_list_kind: "Вид"
   hub_view_list_show_all: "показать все"
   hub_view_list_sort_by: "сортировать по"
@@ -108,8 +108,8 @@ ru:
       site: { one: "Сайт с тегом", other: "Сайты с тегом" }
       template: { one: "Шаблон с тегом", other: "Шаблоны с тегом" }
     created_by:
-      site: "Сайты, созданные пользователем Tiddlyhost"
-      template: "Шаблоны, созданные пользователем Tiddlyhost"
+      site: "Сайты, созданные пользователем THE WikiHost"
+      template: "Шаблоны, созданные пользователем THE WikiHost"
     suffix:
       tagged_with: "с тегом"
       matching: "соответствующие"
