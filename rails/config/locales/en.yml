@@ -5,14 +5,14 @@
 #
 ---
 en:
-  site_title: "Tiddlyhost-Wikiwise - American"
+  site_title: "THE WikiHost - American"
   iso_language_code: "en"
   
   # Logo
-  logo_link_title: "Tiddlyhost-Wikiwise"
+  logo_link_title: "THE WikiHost"
   logo_image_tag: "simplewiki-icon.svg"
   logo_path: "simplewiki-icon.svg"
-  logo_alt: "Tiddlyhost-Wikiwise"
+  logo_alt: "THE WikiHost"
   
   # if registration is switched off
   registration_not_possible: "Account creation not possible!"

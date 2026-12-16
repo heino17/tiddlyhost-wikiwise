@@ -1,8 +1,8 @@
 ---
 es:
   # About-site
-  site_heading_about: "Acerca de Tiddlyhost-Wikiwise"
-  site_text_about: "La forma más fácil de usar <a href=\"https://tiddlywiki.com/\" target=_blank>TiddlyWiki</a> en línea. <p>Esta es una instalación de demostración del fork Tiddlyhost-Wikiwise."
+  site_heading_about: "Acerca de THE WikiHost"
+  site_text_about: "La forma más fácil de usar <a href=\"https://tiddlywiki.com/\" target=_blank>TiddlyWiki</a> en línea. <p>THE WikiHost es una instalación de prueba y desarrollo del fork Tiddlyhost-Wikiwise, basada en Tiddlyhost, una aplicación Rails de Simon Baird para crear y alojar sitios TiddlyWiki."
   site_text2_about: "Si tienes problemas, por favor <a href=\"https://github.com/heino17/tiddlyhost-wikiwise/issues/new\" target=_blank>reporta un issue en GitHub</a> o consulta la página de <a href=\"/support\">Soporte</a> para más opciones."
   about_links_support: "Soporte"
   about_links_faq: "Preguntas frecuentes"

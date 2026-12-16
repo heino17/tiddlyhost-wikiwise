@@ -1,8 +1,8 @@
 ---
 ko:
   # About-site
-  site_heading_about: "Tiddlyhost-Wikiwise 소개"
-  site_text_about: "온라인에서 <a href=\"https://tiddlywiki.com/\" target=_blank>TiddlyWiki</a>를 가장 쉽게 사용할 수 있는 방법입니다. <p>이것은 포크 버전 Tiddlyhost-Wikiwise 의 데모 설치입니다."
+  site_heading_about: "THE WikiHost 소개"
+  site_text_about: "온라인에서 <a href=\"https://tiddlywiki.com/\" target=_blank>TiddlyWiki</a>를 가장 쉽게 사용할 수 있는 방법입니다. <p>THE WikiHost는 Simon Baird가 만든 TiddlyWiki 사이트 생성 및 호스팅용 Rails 애플리케이션인 Tiddlyhost를 기반으로 한 Tiddlyhost-Wikiwise 포크의 테스트 및 개발 설치입니다."
   site_text2_about: "문제가 있으시면 <a href=\"https://github.com/heino17/tiddlyhost-wikiwise/issues/new\" target=_blank>GitHub에 이슈 등록</a>하거나 <a href=\"/support\">지원</a> 페이지에서 추가 옵션을 확인하세요."
   about_links_support: "지원"
   about_links_faq: "FAQ"

@@ -14,7 +14,7 @@ ja:
   これは革新的なオープンソース JavaScript wiki です。また、新しい超軽量 <a href=\"https://feather.wiki/\" target=_blank>Feather Wiki</a> や  
   クラシックなオリジナル <a href=\"https://classic.tiddlywiki.com/\" target=_blank>TiddlyWiki Classic</a> にも対応しています。"  
   signed_out_col3_heading: "このインストールについて"  
-  signed_out_col3_text: "このインストールはフォーク版 <a href=\"https://github.com/heino17/tiddlyhost-wikiwise\" target=_blank>Tiddlyhost-Wikiwise</a> のデモです。詳細は <a href=\"about\">About</a> ページをご覧ください。"
+  signed_out_col3_text: "THE WikiHost<br>は、Simon Baird による TiddlyWiki サイトの作成・ホスティング用 Rails アプリケーション Tiddlyhost をベースにした、<a href=\"https://github.com/heino17/tiddlyhost-wikiwise\" target=_blank>Tiddlyhost-Wikiwise</a> フォークのテストおよび開発用インストールです。"
   signed_out_linkto_explore: "探索ページ"
   # Startpage Get started now - box
   get_started_heading: "今すぐ始める"

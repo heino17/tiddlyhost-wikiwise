@@ -12,8 +12,8 @@ defaults:
   prod_main_site_url: http://localhost:3333
   license_url: https://github.com/heino17/tiddlyhost-wikiwise/blob/main/LICENSE.md
   tiddlyhost_account_email: webmaster@das-buddhistische-haus.de
-  devise_mailer_sender: '"Tiddlyhost-Wikiwise" <webmaster@das-buddhistische-haus.de>'
-  stripe_support_email: '"Tiddlyhost-Wikiwise" <webmaster@das-buddhistische-haus.de>'
+  devise_mailer_sender: '"THE WikiHost" <webmaster@das-buddhistische-haus.de>'
+  stripe_support_email: '"THE WikiHost" <webmaster@das-buddhistische-haus.de>'
   support_email: webmaster@das-buddhistische-haus.de
   support_email_name: heino17 (tiddlyhost-wikiwise)
   default_user_type_name: basic

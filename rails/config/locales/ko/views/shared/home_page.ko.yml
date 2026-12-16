@@ -11,7 +11,7 @@ ko:
   이는 혁신적인 오픈소스 JavaScript 위키입니다. 새로운 초경량 <a href=\"https://feather.wiki/\" target=_blank>Feather Wiki</a>와  
   클래식 오리지널 <a href=\"https://classic.tiddlywiki.com/\" target=_blank>TiddlyWiki Classic</a>도 지원합니다."  
   signed_out_col3_heading: "이 설치에 대해"  
-  signed_out_col3_text: "이 설치는 포크 버전 <a href=\"https://github.com/heino17/tiddlyhost-wikiwise\" target=_blank>Tiddlyhost-Wikiwise</a> 의 데모입니다. 자세한 내용은 <a href=\"about\">소개</a> 페이지를 확인하세요."
+  signed_out_col3_text: "THE WikiHost<br>는 Simon Baird가 만든 TiddlyWiki 사이트 생성 및 호스팅용 Rails 애플리케이션인 Tiddlyhost를 기반으로 한 <a href=\"https://github.com/heino17/tiddlyhost-wikiwise\" target=_blank>Tiddlyhost-Wikiwise</a> 포크의 테스트 및 개발 설치입니다."
   signed_out_linkto_explore: "탐색 페이지"
   # Startpage Get started now - box
   get_started_heading: "지금 시작하기"

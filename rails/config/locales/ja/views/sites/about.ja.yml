@@ -1,8 +1,8 @@
 ---
 ja:
   # About-site
-  site_heading_about: "Tiddlyhost-Wikiwise について"
-  site_text_about: "オンラインで <a href=\"https://tiddlywiki.com/\" target=_blank>TiddlyWiki</a> を最も簡単に利用できる方法です。<p>これはフォーク版 Tiddlyhost-Wikiwise のデモインストールです。"
+  site_heading_about: "THE WikiHost について"
+  site_text_about: "オンラインで <a href=\"https://tiddlywiki.com/\" target=_blank>TiddlyWiki</a> を最も簡単に利用できる方法です。<p>THE WikiHost は、Simon Baird による TiddlyWiki サイトの作成・ホスティング用 Rails アプリケーション Tiddlyhost をベースにした、Tiddlyhost-Wikiwise フォークのテストおよび開発用インストールです。"
   site_text2_about: "問題がある場合は <a href=\"https://github.com/heino17/tiddlyhost-wikiwise/issues/new\" target=_blank>GitHub で issue を報告</a> するか、<a href=\"/support\">サポート</a> ページで他のオプションをご確認ください。"
   about_links_support: "サポート"
   about_links_faq: "FAQ"

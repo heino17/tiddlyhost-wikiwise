@@ -11,7 +11,7 @@ es:
   signed_out_col2_heading: "Impulsado por TiddlyWiki"  
   signed_out_col2_text: "Tiddlyhost está impulsado por <a href=\"https://tiddlywiki.com/\" target=_blank>TiddlyWiki</a>, el revolucionario wiki de JavaScript de código abierto. También soporta el nuevo superligero <a href=\"https://feather.wiki/\" target=_blank>Feather Wiki</a> y el clásico original <a href=\"https://classic.tiddlywiki.com/\" target=_blank>TiddlyWiki Classic</a>."  
   signed_out_col3_heading: "Sobre esta instalación"  
-  signed_out_col3_text: "Esta instalación es una demostración del fork <a href=\"https://github.com/heino17/tiddlyhost-wikiwise\" target=_blank>Tiddlyhost-Wikiwise</a>. Descubre más en la página <a href=\"about\">Acerca de</a>."
+  signed_out_col3_text: "THE WikiHost<br>es una instalación de prueba y desarrollo del fork <a href=\"https://github.com/heino17/tiddlyhost-wikiwise\" target=_blank>Tiddlyhost-Wikiwise</a>, basada en Tiddlyhost, una aplicación Rails de Simon Baird para crear y alojar sitios TiddlyWiki."
   signed_out_linkto_explore: "página Explorar"
   # Startpage Get started now - box
   get_started_heading: "Comienza ahora"

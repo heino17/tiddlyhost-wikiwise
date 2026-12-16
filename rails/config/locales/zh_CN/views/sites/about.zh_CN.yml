@@ -1,8 +1,8 @@
 ---
 zh_CN:
   # About-site
-  site_heading_about: "关于 Tiddlyhost-Wikiwise"
-  site_text_about: "在线使用 <a href=\"https://tiddlywiki.com/\" target=_blank>TiddlyWiki</a> 的最简单方式。 <p>这是分支 Tiddlyhost-Wikiwise 的演示安装。"
+  site_heading_about: "关于 THE WikiHost"
+  site_text_about: "在线使用 <a href=\"https://tiddlywiki.com/\" target=_blank>TiddlyWiki</a> 的最简单方式。 <p>THE WikiHost 是 Tiddlyhost-Wikiwise 分支的测试与开发安装，基于 Simon Baird 开发的用于创建和托管 TiddlyWiki 站点的 Rails 应用 Tiddlyhost。"
   site_text2_about: "如果您有问题，请 <a href=\"https://github.com/heino17/tiddlyhost-wikiwise/issues/new\" target=\"_blank\">在 GitHub 中报告问题</a>，或查看 <a href=\"/support\">支持</a> 页面以获取更多选项。"
   about_links_support: "支持"
   about_links_faq: "FAQ"

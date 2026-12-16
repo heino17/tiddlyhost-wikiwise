@@ -11,7 +11,7 @@ zh_CN:
   signed_out_col2_heading: "由 TiddlyWiki 驱动"
   signed_out_col2_text: "Tiddlyhost 由 <a href=\"https://tiddlywiki.com/\" target=_blank>TiddlyWiki</a> 驱动，这是革命性的开源 JavaScript wiki。它还支持新的超轻量 <a href=\"https://feather.wiki/\" target=_blank>Feather Wiki</a> 和经典原版 <a href=\"https://classic.tiddlywiki.com/\" target=_blank>TiddlyWiki Classic</a>。"
   signed_out_col3_heading: "关于此安装"
-  signed_out_col3_text: "本安装是分支 <a href=\"https://github.com/heino17/tiddlyhost-wikiwise\" target=_blank>Tiddlyhost-Wikiwise</a> 的演示。在 <a href=\"about\">关于</a> 页面了解更多。"
+  signed_out_col3_text: "THE WikiHost<br>是 <a href=\"https://github.com/heino17/tiddlyhost-wikiwise\" target=_blank>Tiddlyhost-Wikiwise</a> 分支的测试与开发安装，基于 Simon Baird 开发的用于创建和托管 TiddlyWiki 站点的 Rails 应用 Tiddlyhost。"
   signed_out_linkto_explore: "探索页面"
   # Startpage Get started now - box
   get_started_heading: "立即开始"

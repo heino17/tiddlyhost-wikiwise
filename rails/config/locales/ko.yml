@@ -5,14 +5,14 @@
 #
 ---
 ko:
-  site_title: "Tiddlyhost-Wikiwise - 한국어"
+  site_title: "THE WikiHost - 한국어"
   iso_language_code: "ko"
   
   # Logo
-  logo_link_title: "Tiddlyhost-Wikiwise"
+  logo_link_title: "THE WikiHost"
   logo_image_tag: "simplewiki-icon.svg"
   logo_path: "simplewiki-icon.svg"
-  logo_alt: "Tiddlyhost-Wikiwise"
+  logo_alt: "THE WikiHost"
   
   # if registration is switched off
   registration_not_possible: "계정 생성 불가능!"
